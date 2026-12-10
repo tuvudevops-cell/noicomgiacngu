@@ -1,0 +1,30 @@
+{
+  "base_url": "https://tuvudevops-cell.github.io/noicomgiacngu",
+  "updated_at": "2026-12-10T14:26:32.302519+00:00",
+  "episodes": {
+    "01": {
+      "title": "Bản Đồ 4 Tầng Tự Chủ Thực Dụng",
+      "long_id": "l_95trg8w5A",
+      "xlsx": "https://docs.google.com/spreadsheets/d/17_W3R2pgZ5GPw4q_0s_oDK98twTmrH9eVW7PMkqpMqs/export?format=xlsx",
+      "copy": "https://docs.google.com/spreadsheets/d/17_W3R2pgZ5GPw4q_0s_oDK98twTmrH9eVW7PMkqpMqs/copy",
+      "cheatsheet": "https://drive.google.com/uc?export=download&id=1LVmZ43D_DPMt29YzxVLzLpqnC5We-RDO",
+      "hub_url": "https://tuvudevops-cell.github.io/noicomgiacngu/ep01/"
+    },
+    "02": {
+      "title": "Quy Tắc Khóa Van 48 Giờ & Bảng Tính Đa Tiền Tệ",
+      "long_id": "JubxS_uLVQc",
+      "xlsx": "https://docs.google.com/spreadsheets/d/1bV2oXxEFZQi8p1Om7NAODKXacSZzDu_9hEzVeizkAM8/export?format=xlsx",
+      "copy": "https://docs.google.com/spreadsheets/d/1bV2oXxEFZQi8p1Om7NAODKXacSZzDu_9hEzVeizkAM8/copy",
+      "cheatsheet": "https://drive.google.com/uc?export=download&id=1vcmQLu1U9MBaBuP-__jIzmP0Ga4swEIf",
+      "hub_url": "https://tuvudevops-cell.github.io/noicomgiacngu/ep02/"
+    },
+    "03": {
+      "title": "Quỹ Hộ Thân 3 Sổ & Kỷ Luật Trước Giờ Ngủ",
+      "long_id": "",
+      "xlsx": "https://docs.google.com/spreadsheets/d/1GEIiRQJcypY0ZF5S3vcbIRbvPC2YVKTlJWQh093ZHL8/export?format=xlsx",
+      "copy": "https://docs.google.com/spreadsheets/d/1GEIiRQJcypY0ZF5S3vcbIRbvPC2YVKTlJWQh093ZHL8/copy",
+      "cheatsheet": "https://drive.google.com/uc?export=download&id=1bmTa39P-eQ8ya1hUVpduVvxrLXLTJ_T1",
+      "hub_url": "https://tuvudevops-cell.github.io/noicomgiacngu/ep03/"
+    }
+  }
+}
